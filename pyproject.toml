@@ -1,0 +1,25 @@
+[build-system]
+requires = ["setuptools>=68", "wheel"]
+build-backend = "setuptools.backends.legacy:build"
+
+[project]
+name = "seqstats"
+version = "0.1.0"
+description = "Fast sequence statistics for FASTA/FASTQ files — N50, GC%, length distributions and more"
+readme = "README.md"
+license = { text = "MIT" }
+requires-python = ">=3.10"
+authors = [{ name = "Wendy Bui", email = "wendybuinta@gmail.com" }]
+keywords = ["bioinformatics", "genomics", "fasta", "fastq", "sequence", "qc"]
+classifiers = [
+    "Programming Language :: Python :: 3",
+    "License :: OSI Approved :: MIT License",
+    "Topic :: Scientific/Engineering :: Bio-Informatics",
+]
+dependencies = []
+
+[project.scripts]
+seqstats = "seqstats.cli:main"
+
+[project.optional-dependencies]
+dev = ["pytest", "pytest-cov"]
