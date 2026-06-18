@@ -23,3 +23,7 @@ seqstats = "seqstats.cli:main"
 
 [project.optional-dependencies]
 dev = ["pytest", "pytest-cov"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+addopts = "-q"

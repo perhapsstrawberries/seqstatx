@@ -1,5 +1,9 @@
 # seqstats
 
+[![CI](https://github.com/perhapsstrawberries/seqstats/actions/workflows/ci.yml/badge.svg)](https://github.com/perhapsstrawberries/seqstats/actions/workflows/ci.yml)
+![Python](https://img.shields.io/badge/python-3.10%2B-blue)
+![License](https://img.shields.io/badge/license-MIT-green)
+
 Fast sequence statistics for FASTA and FASTQ files — works on plain or gzipped inputs, no dependencies.
 
 ```
