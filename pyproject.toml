@@ -3,7 +3,7 @@ requires = ["setuptools>=68", "wheel"]
 build-backend = "setuptools.build_meta"
 
 [project]
-name = "seqstats"
+name = "seqstatx"
 version = "0.1.0"
 description = "Fast sequence statistics for FASTA/FASTQ files — N50, GC%, length distributions and more"
 readme = "README.md"
@@ -19,7 +19,7 @@ classifiers = [
 dependencies = []
 
 [project.scripts]
-seqstats = "seqstats.cli:main"
+seqstatx = "seqstats.cli:main"
 
 [project.optional-dependencies]
 dev = ["pytest", "pytest-cov"]

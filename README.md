@@ -1,6 +1,7 @@
 # seqstats
 
 [![CI](https://github.com/perhapsstrawberries/seqstats/actions/workflows/ci.yml/badge.svg)](https://github.com/perhapsstrawberries/seqstats/actions/workflows/ci.yml)
+[![PyPI](https://img.shields.io/pypi/v/seqstatx)](https://pypi.org/project/seqstatx/)
 ![Python](https://img.shields.io/badge/python-3.10%2B-blue)
 ![License](https://img.shields.io/badge/license-MIT-green)
 
@@ -16,7 +17,7 @@ SRR10045678_1.fastq.gz          10000000  1,510,000,000  50.21   151.0       151
 ## Install
 
 ```bash
-pip install git+https://github.com/perhapsstrawberries/seqstats.git
+pip install seqstatx
 ```
 
 Or for development:
@@ -31,16 +32,16 @@ pip install -e .
 
 ```bash
 # single file
-seqstats genome.fa
+seqstatx genome.fa
 
 # multiple files, gzipped FASTQ
-seqstats sample1.fastq.gz sample2.fastq.gz
+seqstatx sample1.fastq.gz sample2.fastq.gz
 
 # TSV output for downstream parsing
-seqstats --tsv *.fa > stats.tsv
+seqstatx --tsv *.fa > stats.tsv
 
 # pipe to column for alignment
-seqstats --tsv *.fastq.gz | column -t
+seqstatx --tsv *.fastq.gz | column -t
 ```
 
 ## Metrics

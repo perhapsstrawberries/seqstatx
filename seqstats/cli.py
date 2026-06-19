@@ -45,18 +45,18 @@ def _tsv_row(stats: SeqStats) -> str:
 
 def main(argv: list[str] | None = None) -> None:
     parser = argparse.ArgumentParser(
-        prog="seqstats",
+        prog="seqstatx",
         description="Compute sequence statistics for FASTA/FASTQ files.",
         formatter_class=argparse.RawDescriptionHelpFormatter,
         epilog="""examples:
-  seqstats genome.fa
-  seqstats *.fastq.gz
-  seqstats --tsv reads.fq.gz > stats.tsv
-  seqstats --tsv sample1.fa sample2.fa | column -t""",
+  seqstatx genome.fa
+  seqstatx *.fastq.gz
+  seqstatx --tsv reads.fq.gz > stats.tsv
+  seqstatx --tsv sample1.fa sample2.fa | column -t""",
     )
     parser.add_argument("files", nargs="+", type=Path, metavar="FILE")
     parser.add_argument("--tsv", action="store_true", help="output tab-separated values")
-    parser.add_argument("--version", action="version", version=f"seqstats {__version__}")
+    parser.add_argument("--version", action="version", version=f"seqstatx {__version__}")
 
     args = parser.parse_args(argv)
 

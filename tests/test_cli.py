@@ -54,4 +54,4 @@ def test_cli_version():
         capture_output=True,
         text=True,
     )
-    assert "seqstats" in result.stdout
+    assert "seqstatx" in result.stdout
